@@ -12,7 +12,7 @@
 - C) Ejecuta contenedores directamente
 - D) Puede usar afinidad/anti-afinidad
 
-**Solución:** A, D
+**Solución:** A, B, D
 
 ## **2. Sobre el API Server, elige las respuestas correctas:**
 
@@ -21,7 +21,7 @@
 - C) Almacena estado directamente en etcd
 - D) Ejecuta Pods
 
-**Solución:** B, C
+**Solución:** A, B, C
 
 
 ## **3. Elige la respuesta correcta sobre Terraform**
@@ -30,7 +30,7 @@
 - C) `terraform apply` ejecuta los cambios propuestos en la infraestructura
 - D) `terraform output` borra el estado actual
 
-**Solución:**  C
+**Solución:** C
 
 ## **4. Sobre Pods, elige las respuestas correctas:**
 
@@ -57,7 +57,7 @@
 - C) Gestionan directamente nodos
 - D) Permiten estrategias de actualización
 
-**Solución:** B, 
+**Solución:** A, B, D
 
 ## **7. Selecciona que afirmación es incorrecta sobre Git y el comando Cherry-pick**
 - A) `git cherry-pick <hash>` aplica los cambios de un commit específico a la rama actual
@@ -75,7 +75,7 @@
 - C) No permiten escalado
 - D) Usan ReplicaSets por debajo
 
-**Solución:** A, B, D 
+**Solución:** A, B
 
 ## **9. Elige las respuestas correctas sobre Services:**
 ---------------------------------------------------------------------------------------------------------------------------
@@ -84,7 +84,7 @@
 - C) LoadBalancer depende del proveedor cloud
 - D) Ingress es un tipo de recurso Service
 
-**Solución:** C, D
+**Solución:** A, B, C
 
 ## **10. Selecciona que afirmación es incorrecta sobre Cloud Functions y Cloud Run**
 - A) Cloud Functions es mejor para fragmentos de código pequeños basados en eventos
@@ -101,7 +101,7 @@
 - C) Es necesario para PV estáticos
 - D) Puede definir parámetros del almacenamiento
 
-**Solución:** B, D
+**Solución:** A, B, D
 
 ## **12. Elige las respuestas correctas respecto a los ConfigMaps:**
 
@@ -128,7 +128,7 @@
 - C) Es solo para usuarios humanos
 - D) Permite cuentas de servicio
 
-**Solución:**A, B, D
+**Solución:** A, B, D
 
 
 ## **15. Elige las respuestas correctas respecto a comandos Git**
@@ -163,7 +163,7 @@
 - C) Un workflow puede contener múltiples "Jobs" que se ejecutan en paralelo por defecto
 - D) La sección `on:` define los eventos que disparan el workflow <-----------
 
-**Solución:** A, C, 
+**Solución:** A, C, D
 
 ## **19. Que afirmación es correcta sobre Google Cloud Logging**
 - A) Cloud Logging permite centralizar los logs de Cloud Run, GKE y Cloud Functions <---- entre otros
