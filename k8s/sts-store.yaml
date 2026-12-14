@@ -3,7 +3,7 @@ kind: StatefulSet
 metadata:
   name: sts-storage
 spec:
-  serviceName: backend-storage
+  serviceName: svc-storage
   replicas: 1
   selector:
     matchLabels:
@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: storage
-          image: gcr.io/repaso-examen-500009/backend-storage
+          image: gcr.io/imat-td-2026-202308033/backend-storage:latest
           ports:
             - containerPort: 3000
           volumeMounts:
@@ -31,3 +31,5 @@ spec:
         resources:
           requests:
             storage: 1Gi
+
+

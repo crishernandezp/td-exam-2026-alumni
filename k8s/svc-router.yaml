@@ -8,3 +8,5 @@ spec:
     app: router
   ports:
     - port: 3000
+
+    

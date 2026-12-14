@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: router
-          image: gcr.io/repaso-examen-500009/router
+          image: gcr.io/imat-td-2026-202308033/router:latest
           ports:
             - containerPort: 3000
           volumeMounts:
@@ -25,9 +25,11 @@ spec:
     - metadata:
         name: data
       spec:
-        accessModes: 
+        accessModes:
           - ReadWriteOnce
         storageClassName: standard
         resources:
           requests:
             storage: 1Gi
+
+            
